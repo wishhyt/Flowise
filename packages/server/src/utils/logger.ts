@@ -126,7 +126,7 @@ export function expressRequestLogger(req: Request, res: Response, next: NextFunc
                 POST: '⬆️',
                 PUT: '🖊',
                 DELETE: '❌',
-                OPTION: '🔗'
+                OPTIONS: '🔗'
             }
 
             return requetsEmojis[method] || '?'
